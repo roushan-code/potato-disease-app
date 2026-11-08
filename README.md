@@ -1,36 +1,38 @@
-# Potato Leaf Disease App
+# LeafLens: Potato and Tomato Disease Screening
 
-This Streamlit app uses the trained EfficientNetB2 model to classify potato-leaf images.
+LeafLens is a Streamlit app for screening potato and tomato leaf images with two trained EfficientNetB2 models.
 
-## Setup
+## Required model files
 
-1. Download `potato_disease_efficientnetb2.keras` from Kaggle.
-2. Place it in this folder beside `app.py`.
-3. Create and activate a Python environment.
-4. Install dependencies:
+Place both model files beside `app.py`:
 
-```powershell
-python -m pip install -r requirements.txt
+```text
+potato_disease_efficientnetb2.keras
+tomato_disease_efficientnetb2.keras
 ```
+
+The potato model is already in this folder. Download the tomato model from the Kaggle notebook output after training.
 
 ## Run locally
 
+Python 3.11 is recommended for TensorFlow:
+
 ```powershell
+py -3.11 -m venv .venv
+.venv\\Scripts\\Activate.ps1
+python -m pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The browser will open the upload interface automatically.
+## Use the app
 
-## Important
+1. Select Potato or Tomato.
+2. Select English, Hindi, or Sinhala.
+3. Upload one or more clear leaf images.
+4. Click Analyze images.
+5. Review the prediction, confidence, and top alternatives.
+6. Download the CSV summary when analyzing multiple images.
 
-The model expects the same seven classes used during training:
+## Better results
 
-- Bacteria
-- Fungi
-- Healthy
-- Nematode
-- Pest
-- Phytopthora
-- Virus
-
-The prediction is an AI estimate. It should not be treated as a definitive agricultural diagnosis.
+Use a sharp, well-lit image with one leaf filling most of the frame. Avoid blur, strong shadows, cluttered backgrounds, and images where the symptoms are too small to see. The prediction is an AI estimate, not a definitive agricultural diagnosis; confirm important cases with an agriculture professional.
