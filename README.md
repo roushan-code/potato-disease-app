@@ -26,12 +26,15 @@ streamlit run app.py
 
 ## Use the app
 
-1. Select Potato or Tomato.
-2. Select English, Hindi, or Sinhala.
+1. On the first screen, choose English, Hindi, or Bengali.
+2. Select Potato or Tomato.
 3. Upload one or more clear leaf images.
-4. Click Analyze images.
+4. Click Analyze leaf.
 5. Review the prediction, confidence, and top alternatives.
 6. Download the CSV summary when analyzing multiple images.
+
+The interface includes a farmer welcome, a text-over-image hero, use-case cards,
+three simple instruction steps, and potato/tomato image examples.
 
 ## Better results
 
