@@ -29,6 +29,11 @@ MODELS = {
             "Tomato_mosaic_virus", "healthy", "powdery_mildew",
         ],
     },
+    "sugarcane": {
+        "filename": "resnet50_sugarcane_leaf_model.keras",
+        "image_size": 224,
+        "classes": ["Healthy", "Mosaic", "RedRot", "Rust", "Yellow"],
+    },
 }
 
 TEXT = {
@@ -39,7 +44,7 @@ TEXT = {
         "brand": "LeafLens",
         "tagline": "Smart crop health screening",
         "hero_title": "Protect your crop. Improve your harvest.",
-        "hero_text": "Upload a clear photo of your potato or tomato leaf and get an instant AI screening to guide your next step.",
+        "hero_text": "Upload a clear photo of your potato, tomato, or sugarcane leaf and get an AI screening to guide your next step.",
         "start": "Start leaf check",
         "why_title": "Why use LeafLens?",
         "why_text": "Detect early warning signs before they spread across the field.",
@@ -51,16 +56,17 @@ TEXT = {
         "why_text_3": "Simple results and guidance in your own language.",
         "steps_title": "Check a leaf in 3 simple steps",
         "step_1": "Choose your crop",
-        "step_1_text": "Select potato or tomato.",
+        "step_1_text": "Select potato, tomato, or sugarcane.",
         "step_2": "Upload clear photos",
         "step_2_text": "Show one leaf clearly in the frame.",
         "step_3": "View the result",
         "step_3_text": "Review the prediction and confidence.",
-        "gallery_title": "Potato and tomato examples",
+        "gallery_title": "Potato, tomato and sugarcane examples",
         "language": "Language",
         "crop": "Select crop",
         "potato": "Potato",
         "tomato": "Tomato",
+        "sugarcane": "Sugarcane",
         "upload": "Upload leaf images",
         "upload_help": "Take a sharp, well-lit photo of one leaf.",
         "analyze": "Analyze leaf",
@@ -85,7 +91,7 @@ TEXT = {
         "brand": "LeafLens",
         "tagline": "फसल स्वास्थ्य की स्मार्ट जांच",
         "hero_title": "फसल की रक्षा करें। पैदावार बढ़ाएं।",
-        "hero_text": "अपने आलू या टमाटर की पत्ती की साफ तस्वीर अपलोड करें और तुरंत AI जांच प्राप्त करें।",
+        "hero_text": "अपने आलू, टमाटर या गन्ने की पत्ती की साफ तस्वीर अपलोड करें और AI जांच प्राप्त करें।",
         "start": "पत्ती जांच शुरू करें",
         "why_title": "LeafLens क्यों इस्तेमाल करें?",
         "why_text": "बीमारी पूरे खेत में फैलने से पहले शुरुआती संकेत पहचानें।",
@@ -97,16 +103,17 @@ TEXT = {
         "why_text_3": "अपनी भाषा में सरल परिणाम और सलाह।",
         "steps_title": "केवल 3 आसान चरणों में जांच करें",
         "step_1": "फसल चुनें",
-        "step_1_text": "आलू या टमाटर चुनें।",
+        "step_1_text": "आलू, टमाटर या गन्ना चुनें।",
         "step_2": "साफ तस्वीरें अपलोड करें",
         "step_2_text": "एक पत्ती को फ्रेम में साफ रखें।",
         "step_3": "परिणाम देखें",
         "step_3_text": "अनुमान और भरोसे का स्तर देखें।",
-        "gallery_title": "आलू और टमाटर के उदाहरण",
+        "gallery_title": "आलू, टमाटर और गन्ने के उदाहरण",
         "language": "भाषा",
         "crop": "फसल चुनें",
         "potato": "आलू",
         "tomato": "टमाटर",
+        "sugarcane": "गन्ना",
         "upload": "पत्ती की तस्वीरें अपलोड करें",
         "upload_help": "एक पत्ती की साफ और अच्छी रोशनी वाली तस्वीर लें।",
         "analyze": "पत्ती का विश्लेषण करें",
@@ -131,7 +138,7 @@ TEXT = {
         "brand": "LeafLens",
         "tagline": "স্মার্ট ফসলের স্বাস্থ্য পরীক্ষা",
         "hero_title": "ফসল রক্ষা করুন। ফলন বাড়ান।",
-        "hero_text": "আপনার আলু বা টমেটোর পাতার স্পষ্ট ছবি আপলোড করুন এবং সঙ্গে সঙ্গে AI পরীক্ষা পান।",
+        "hero_text": "আপনার আলু, টমেটো বা আখের পাতার স্পষ্ট ছবি আপলোড করুন এবং AI পরীক্ষা পান।",
         "start": "পাতার পরীক্ষা শুরু করুন",
         "why_title": "LeafLens কেন ব্যবহার করবেন?",
         "why_text": "রোগ পুরো ক্ষেতে ছড়ানোর আগেই প্রাথমিক লক্ষণ শনাক্ত করুন।",
@@ -143,16 +150,17 @@ TEXT = {
         "why_text_3": "আপনার ভাষায় সহজ ফলাফল ও নির্দেশনা।",
         "steps_title": "৩টি সহজ ধাপে পরীক্ষা করুন",
         "step_1": "ফসল বেছে নিন",
-        "step_1_text": "আলু বা টমেটো নির্বাচন করুন।",
+        "step_1_text": "আলু, টমেটো বা আখ নির্বাচন করুন।",
         "step_2": "স্পষ্ট ছবি আপলোড করুন",
         "step_2_text": "একটি পাতা ফ্রেমে পরিষ্কার রাখুন।",
         "step_3": "ফলাফল দেখুন",
         "step_3_text": "অনুমান এবং আস্থার মাত্রা দেখুন।",
-        "gallery_title": "আলু এবং টমেটোর উদাহরণ",
+        "gallery_title": "আলু, টমেটো এবং আখের উদাহরণ",
         "language": "ভাষা",
         "crop": "ফসল বেছে নিন",
         "potato": "আলু",
         "tomato": "টমেটো",
+        "sugarcane": "আখ",
         "upload": "পাতার ছবি আপলোড করুন",
         "upload_help": "একটি পাতার স্পষ্ট ও ভালো আলোর ছবি তুলুন।",
         "analyze": "পাতা বিশ্লেষণ করুন",
@@ -234,13 +242,17 @@ div[data-testid="stMetric"] { background:#f7faf5; border-radius:14px; padding:14
 .stButton > button, .stDownloadButton > button { border-radius:999px; min-height:48px; border:0; background:var(--green); color:white; font-weight:800; }
 .stButton > button:hover, .stDownloadButton > button:hover { background:#0d3d2e; color:white; }
 .st-key-crop_potato button[data-testid="stBaseButton-secondary"],
-.st-key-crop_tomato button[data-testid="stBaseButton-secondary"] { background:#ffffff !important; color:#174f3d !important; border:1px solid #b9cbbd !important; }
+.st-key-crop_tomato button[data-testid="stBaseButton-secondary"],
+.st-key-crop_sugarcane button[data-testid="stBaseButton-secondary"] { background:#ffffff !important; color:#174f3d !important; border:1px solid #b9cbbd !important; }
 .st-key-crop_potato button[data-testid="stBaseButton-secondary"]:hover,
-.st-key-crop_tomato button[data-testid="stBaseButton-secondary"]:hover { background:#eaf2e8 !important; color:#0d3d2e !important; border-color:#174f3d !important; }
+.st-key-crop_tomato button[data-testid="stBaseButton-secondary"]:hover,
+.st-key-crop_sugarcane button[data-testid="stBaseButton-secondary"]:hover { background:#eaf2e8 !important; color:#0d3d2e !important; border-color:#174f3d !important; }
 .st-key-crop_potato button[data-testid="stBaseButton-primary"],
-.st-key-crop_tomato button[data-testid="stBaseButton-primary"] { background:#174f3d !important; color:#ffffff !important; border:1px solid #174f3d !important; }
+.st-key-crop_tomato button[data-testid="stBaseButton-primary"],
+.st-key-crop_sugarcane button[data-testid="stBaseButton-primary"] { background:#174f3d !important; color:#ffffff !important; border:1px solid #174f3d !important; }
 .st-key-crop_potato button[data-testid="stBaseButton-primary"]:hover,
-.st-key-crop_tomato button[data-testid="stBaseButton-primary"]:hover { background:#0d3d2e !important; color:#ffffff !important; border-color:#0d3d2e !important; }
+.st-key-crop_tomato button[data-testid="stBaseButton-primary"]:hover,
+.st-key-crop_sugarcane button[data-testid="stBaseButton-primary"]:hover { background:#0d3d2e !important; color:#ffffff !important; border-color:#0d3d2e !important; }
 @media(max-width:700px) {
  .hero { min-height:520px; }
  .hero-copy { left:28px; right:28px; top:auto; bottom:34px; transform:none; }
@@ -275,7 +287,7 @@ if st.session_state.language is None:
                 if st.button(native, key=f"lang_{key}", use_container_width=True):
                     st.session_state.language = key
                     st.rerun()
-        st.caption("🌾 LeafLens · Potato & Tomato Disease Screening")
+        st.caption("🌾 LeafLens · Crop Disease Screening")
     st.stop()
 
 language = st.session_state.language
@@ -339,17 +351,23 @@ st.markdown(
     f'<div class="section-head"><h2>{t["gallery_title"]}</h2></div>',
     unsafe_allow_html=True,
 )
-g1, g2, g3, g4, g5 = st.columns(5)
 sample_images = [
-    (g1, "potato1.png", t["potato"]),
-    (g2, "potato2.png", t["potato"]),
-    (g3, "tomato1.png", t["tomato"]),
-    (g4, "tomato2.png", t["tomato"]),
-    (g5, "tomato3.png", t["tomato"]),
+    ("potato1.png", t["potato"]),
+    ("potato2.png", t["potato"]),
+    ("tomato1.png", t["tomato"]),
+    ("tomato2.png", t["tomato"]),
+    ("tomato3.png", t["tomato"]),
+    ("sugercan1.png", t["sugarcane"]),
+    ("sugercane2.png", t["sugarcane"]),
 ]
-for col, filename, label in sample_images:
-    with col:
-        st.image(APP_DIR / filename, caption=label, use_container_width=True)
+for row_start in range(0, len(sample_images), 4):
+    gallery_columns = st.columns(4)
+    for col, (filename, label) in zip(
+        gallery_columns,
+        sample_images[row_start:row_start + len(gallery_columns)],
+    ):
+        with col:
+            st.image(APP_DIR / filename, caption=label, use_container_width=True)
 
 st.markdown('<div class="detector">', unsafe_allow_html=True)
 if "active_crop" not in st.session_state:
@@ -361,7 +379,7 @@ def select_crop(crop):
 
 
 st.markdown(f"**{t['crop']}**")
-potato_column, tomato_column = st.columns(2)
+potato_column, tomato_column, sugarcane_column = st.columns(3)
 with potato_column:
     st.button(
         t["potato"],
@@ -378,6 +396,15 @@ with tomato_column:
         type="primary" if st.session_state.active_crop == "tomato" else "secondary",
         on_click=select_crop,
         args=("tomato",),
+        use_container_width=True,
+    )
+with sugarcane_column:
+    st.button(
+        t["sugarcane"],
+        key="crop_sugarcane",
+        type="primary" if st.session_state.active_crop == "sugarcane" else "secondary",
+        on_click=select_crop,
+        args=("sugarcane",),
         use_container_width=True,
     )
 
